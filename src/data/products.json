@@ -1,0 +1,458 @@
+[
+  {
+    "id": "1",
+    "name": "Aashirvaad Atta",
+    "slug": "aashirvaad-atta",
+    "category": "staples-grains",
+    "brand": "Aashirvaad",
+    "price": 220,
+    "mrp": 280,
+    "unit": "5 kg",
+    "images": [
+      "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&h=400&fit=crop"
+    ],
+    "description": "Premium quality wheat flour suitable for making rotis and bread. Made from finest wheat grains.",
+    "rating": 4.6,
+    "reviewCount": 1240,
+    "inStock": true,
+    "tags": ["staple", "wheat", "flour"]
+  },
+  {
+    "id": "2",
+    "name": "Amul Butter",
+    "slug": "amul-butter",
+    "category": "dairy-eggs",
+    "brand": "Amul",
+    "price": 95,
+    "mrp": 120,
+    "unit": "500g",
+    "images": [
+      "https://images.unsplash.com/photo-1589985643862-18cf36407ba9?w=400&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1587110063919-55cc0abce60b?w=400&h=300&fit=crop"
+    ],
+    "description": "Fresh, creamy butter from India's favourite dairy brand. Perfect for cooking and baking.",
+    "rating": 4.7,
+    "reviewCount": 892,
+    "inStock": true,
+    "tags": ["dairy", "butter", "cooking"]
+  },
+  {
+    "id": "3",
+    "name": "Toor Dal",
+    "slug": "toor-dal",
+    "category": "staples-grains",
+    "brand": "24 Mantra",
+    "price": 85,
+    "mrp": 120,
+    "unit": "1 kg",
+    "images": [
+      "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400&h=300&fit=crop"
+    ],
+    "description": "Organic toor dal rich in protein and fiber. Essential for Indian cuisine.",
+    "rating": 4.5,
+    "reviewCount": 567,
+    "inStock": true,
+    "tags": ["dal", "pulses", "organic"]
+  },
+  {
+    "id": "4",
+    "name": "Tata Salt",
+    "slug": "tata-salt",
+    "category": "staples-grains",
+    "brand": "Tata",
+    "price": 20,
+    "mrp": 25,
+    "unit": "1 kg",
+    "images": [
+      "https://images.unsplash.com/photo-1587049352960-ac8dd3a63332?w=400&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400&h=300&fit=crop"
+    ],
+    "description": "Pure iodized salt for healthy cooking. Fortified with essential minerals.",
+    "rating": 4.4,
+    "reviewCount": 234,
+    "inStock": true,
+    "tags": ["salt", "staple", "iodized"]
+  },
+  {
+    "id": "5",
+    "name": "Maggi Noodles",
+    "slug": "maggi-noodles",
+    "category": "snacks",
+    "brand": "Maggi",
+    "price": 12,
+    "mrp": 15,
+    "unit": "80g",
+    "images": [
+      "https://images.unsplash.com/photo-1612528443702-f6741f70a049?w=400&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1599599810694-ad8c0f2f8c26?w=400&h=300&fit=crop"
+    ],
+    "description": "Popular instant noodles. Quick to prepare and delicious taste.",
+    "rating": 4.3,
+    "reviewCount": 1899,
+    "inStock": true,
+    "tags": ["noodles", "instant", "quick"]
+  },
+  {
+    "id": "6",
+    "name": "Parle-G Biscuits",
+    "slug": "parle-g-biscuits",
+    "category": "snacks",
+    "brand": "Parle-G",
+    "price": 65,
+    "mrp": 85,
+    "unit": "250g",
+    "images": [
+      "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=400&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1612528443702-f6741f70a049?w=400&h=400&fit=crop"
+    ],
+    "description": "India's favourite glucose biscuits. Perfect with tea or milk.",
+    "rating": 4.6,
+    "reviewCount": 2345,
+    "inStock": true,
+    "tags": ["biscuits", "snack", "breakfast"]
+  },
+  {
+    "id": "7",
+    "name": "Fortune Oil",
+    "slug": "fortune-oil",
+    "category": "staples-grains",
+    "brand": "Fortune",
+    "price": 155,
+    "mrp": 210,
+    "unit": "1 L",
+    "images": [
+      "https://images.unsplash.com/photo-1587049352960-ac8dd3a63332?w=400&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400&h=300&fit=crop"
+    ],
+    "description": "Premium refined cooking oil for all your kitchen needs.",
+    "rating": 4.4,
+    "reviewCount": 876,
+    "inStock": true,
+    "tags": ["oil", "cooking", "refined"]
+  },
+  {
+    "id": "8",
+    "name": "Surf Excel",
+    "slug": "surf-excel",
+    "category": "household-cleaning",
+    "brand": "Surf",
+    "price": 95,
+    "mrp": 140,
+    "unit": "1 kg",
+    "images": [
+      "https://images.unsplash.com/photo-1584622181563-430f63602d4b?w=400&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1599599810694-ad8c0f2f8c26?w=400&h=300&fit=crop"
+    ],
+    "description": "Powerful detergent powder for effective cleaning of tough stains.",
+    "rating": 4.5,
+    "reviewCount": 1203,
+    "inStock": true,
+    "tags": ["detergent", "cleaning", "laundry"]
+  },
+  {
+    "id": "9",
+    "name": "Basmati Rice (India Gate)",
+    "slug": "basmati-rice-india-gate",
+    "category": "staples-grains",
+    "brand": "India Gate",
+    "price": 380,
+    "mrp": 500,
+    "unit": "5 kg",
+    "images": [
+      "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&h=300&fit=crop"
+    ],
+    "description": "Premium long-grain basmati rice. Perfect for biryanis and pulaos.",
+    "rating": 4.7,
+    "reviewCount": 1567,
+    "inStock": true,
+    "tags": ["rice", "basmati", "premium"]
+  },
+  {
+    "id": "10",
+    "name": "Amul Milk",
+    "slug": "amul-milk",
+    "category": "dairy-eggs",
+    "brand": "Amul",
+    "price": 28,
+    "mrp": 35,
+    "unit": "500 ml",
+    "images": [
+      "https://images.unsplash.com/photo-1550583724-b2692b558fa7?w=400&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1587110063919-55cc0abce60b?w=400&h=300&fit=crop"
+    ],
+    "description": "Fresh pasteurized milk. Rich in calcium and essential nutrients.",
+    "rating": 4.6,
+    "reviewCount": 2134,
+    "inStock": true,
+    "tags": ["milk", "dairy", "fresh"]
+  },
+  {
+    "id": "11",
+    "name": "Kissan Jam",
+    "slug": "kissan-jam",
+    "category": "snacks",
+    "brand": "Kissan",
+    "price": 85,
+    "mrp": 120,
+    "unit": "500g",
+    "images": [
+      "https://images.unsplash.com/photo-1599599810694-ad8c0f2f8c26?w=400&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1612528443702-f6741f70a049?w=400&h=400&fit=crop"
+    ],
+    "description": "Delicious fruit jam made from real fruits. Perfect for breakfast.",
+    "rating": 4.5,
+    "reviewCount": 456,
+    "inStock": true,
+    "tags": ["jam", "spread", "breakfast"]
+  },
+  {
+    "id": "12",
+    "name": "Domex Floor Cleaner",
+    "slug": "domex-floor-cleaner",
+    "category": "household-cleaning",
+    "brand": "Domex",
+    "price": 75,
+    "mrp": 100,
+    "unit": "500 ml",
+    "images": [
+      "https://images.unsplash.com/photo-1584622181563-430f63602d4b?w=400&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1599599810694-ad8c0f2f8c26?w=400&h=300&fit=crop"
+    ],
+    "description": "Powerful floor cleaner with disinfectant action.",
+    "rating": 4.4,
+    "reviewCount": 678,
+    "inStock": true,
+    "tags": ["cleaner", "floor", "disinfectant"]
+  },
+  {
+    "id": "13",
+    "name": "Colgate Toothpaste",
+    "slug": "colgate-toothpaste",
+    "category": "personal-care",
+    "brand": "Colgate",
+    "price": 65,
+    "mrp": 90,
+    "unit": "100g",
+    "images": [
+      "https://images.unsplash.com/photo-1587437437807-4e2b66f79e3a?w=400&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1599599810694-ad8c0f2f8c26?w=400&h=300&fit=crop"
+    ],
+    "description": "Trusted toothpaste for strong teeth and fresh breath.",
+    "rating": 4.5,
+    "reviewCount": 1203,
+    "inStock": true,
+    "tags": ["toothpaste", "dental", "oral-care"]
+  },
+  {
+    "id": "14",
+    "name": "Lifebuoy Soap",
+    "slug": "lifebuoy-soap",
+    "category": "personal-care",
+    "brand": "Lifebuoy",
+    "price": 35,
+    "mrp": 45,
+    "unit": "125g",
+    "images": [
+      "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1599599810694-ad8c0f2f8c26?w=400&h=300&fit=crop"
+    ],
+    "description": "Protective antibacterial soap for daily use.",
+    "rating": 4.3,
+    "reviewCount": 892,
+    "inStock": true,
+    "tags": ["soap", "bath", "antibacterial"]
+  },
+  {
+    "id": "15",
+    "name": "Cadbury Dairy Milk",
+    "slug": "cadbury-dairy-milk",
+    "category": "snacks",
+    "brand": "Cadbury",
+    "price": 45,
+    "mrp": 60,
+    "unit": "40g",
+    "images": [
+      "https://images.unsplash.com/photo-1612528443702-f6741f70a049?w=400&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1599599810694-ad8c0f2f8c26?w=400&h=300&fit=crop"
+    ],
+    "description": "Chocolate bar loved by Indians. Smooth and creamy.",
+    "rating": 4.6,
+    "reviewCount": 2345,
+    "inStock": true,
+    "tags": ["chocolate", "snack", "sweet"]
+  },
+  {
+    "id": "16",
+    "name": "Haldiram's Mixture",
+    "slug": "haldirams-mixture",
+    "category": "snacks",
+    "brand": "Haldiram's",
+    "price": 65,
+    "mrp": 90,
+    "unit": "200g",
+    "images": [
+      "https://images.unsplash.com/photo-1599599810694-ad8c0f2f8c26?w=400&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1582160562228-6f9c0ae1aa0a?w=400&h=400&fit=crop"
+    ],
+    "description": "Delicious savory mixture. Perfect tea-time snack.",
+    "rating": 4.5,
+    "reviewCount": 678,
+    "inStock": true,
+    "tags": ["snack", "namkeen", "savory"]
+  },
+  {
+    "id": "17",
+    "name": "Nescafe Gold",
+    "slug": "nescafe-gold",
+    "category": "beverages",
+    "brand": "Nescafe",
+    "price": 220,
+    "mrp": 300,
+    "unit": "100g",
+    "images": [
+      "https://images.unsplash.com/photo-1599639957043-cd37c05f2c50?w=400&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1599599810694-ad8c0f2f8c26?w=400&h=300&fit=crop"
+    ],
+    "description": "Premium instant coffee. Rich aroma and smooth taste.",
+    "rating": 4.6,
+    "reviewCount": 1203,
+    "inStock": true,
+    "tags": ["coffee", "instant", "beverage"]
+  },
+  {
+    "id": "18",
+    "name": "Brooke Bond Red Label",
+    "slug": "brooke-bond-red-label",
+    "category": "beverages",
+    "brand": "Brooke Bond",
+    "price": 150,
+    "mrp": 200,
+    "unit": "250g",
+    "images": [
+      "https://images.unsplash.com/photo-1597318972268-3a21d9e337e1?w=400&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1599599810694-ad8c0f2f8c26?w=400&h=300&fit=crop"
+    ],
+    "description": "Popular Indian tea. Blended for perfect morning cup.",
+    "rating": 4.5,
+    "reviewCount": 1567,
+    "inStock": true,
+    "tags": ["tea", "beverage", "breakfast"]
+  },
+  {
+    "id": "19",
+    "name": "Sprite",
+    "slug": "sprite",
+    "category": "beverages",
+    "brand": "Sprite",
+    "price": 40,
+    "mrp": 60,
+    "unit": "600 ml",
+    "images": [
+      "https://images.unsplash.com/photo-1555088123-93d532521f31?w=400&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1599599810694-ad8c0f2f8c26?w=400&h=300&fit=crop"
+    ],
+    "description": "Refreshing lemon-lime soda. Obey Your Thirst!",
+    "rating": 4.2,
+    "reviewCount": 892,
+    "inStock": true,
+    "tags": ["soda", "beverage", "cold-drink"]
+  },
+  {
+    "id": "20",
+    "name": "Frito Lay Lays",
+    "slug": "frito-lay-lays",
+    "category": "snacks",
+    "brand": "Lays",
+    "price": 20,
+    "mrp": 30,
+    "unit": "30g",
+    "images": [
+      "https://images.unsplash.com/photo-1582160562228-6f9c0ae1aa0a?w=400&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1599599810694-ad8c0f2f8c26?w=400&h=300&fit=crop"
+    ],
+    "description": "Crispy potato chips. Light, fluffy, and delicious.",
+    "rating": 4.4,
+    "reviewCount": 1899,
+    "inStock": true,
+    "tags": ["chips", "snack", "potato"]
+  },
+  {
+    "id": "21",
+    "name": "Gillette Shaving Gel",
+    "slug": "gillette-shaving-gel",
+    "category": "personal-care",
+    "brand": "Gillette",
+    "price": 95,
+    "mrp": 140,
+    "unit": "200g",
+    "images": [
+      "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1599599810694-ad8c0f2f8c26?w=400&h=300&fit=crop"
+    ],
+    "description": "Smooth shaving gel for a close, comfortable shave.",
+    "rating": 4.5,
+    "reviewCount": 456,
+    "inStock": true,
+    "tags": ["shaving", "grooming", "personal-care"]
+  },
+  {
+    "id": "22",
+    "name": "Tomatoes",
+    "slug": "tomatoes",
+    "category": "fruits-vegetables",
+    "brand": "Local Fresh",
+    "price": 30,
+    "mrp": 40,
+    "unit": "per kg",
+    "images": [
+      "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&h=300&fit=crop"
+    ],
+    "description": "Fresh, juicy tomatoes from local farms.",
+    "rating": 4.4,
+    "reviewCount": 234,
+    "inStock": true,
+    "tags": ["vegetable", "fresh", "local"]
+  },
+  {
+    "id": "23",
+    "name": "Onions",
+    "slug": "onions",
+    "category": "fruits-vegetables",
+    "brand": "Local Fresh",
+    "price": 25,
+    "mrp": 35,
+    "unit": "per kg",
+    "images": [
+      "https://images.unsplash.com/photo-1587049352960-ac8dd3a63332?w=400&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&h=300&fit=crop"
+    ],
+    "description": "Fresh yellow onions. Essential ingredient for Indian cooking.",
+    "rating": 4.3,
+    "reviewCount": 345,
+    "inStock": true,
+    "tags": ["vegetable", "staple", "fresh"]
+  },
+  {
+    "id": "24",
+    "name": "Potatoes",
+    "slug": "potatoes",
+    "category": "fruits-vegetables",
+    "brand": "Local Fresh",
+    "price": 20,
+    "mrp": 30,
+    "unit": "per kg",
+    "images": [
+      "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400&h=400&fit=crop",
+      "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&h=300&fit=crop"
+    ],
+    "description": "Fresh potatoes. Versatile ingredient for all dishes.",
+    "rating": 4.2,
+    "reviewCount": 198,
+    "inStock": true,
+    "tags": ["vegetable", "staple", "fresh"]
+  }
+]
