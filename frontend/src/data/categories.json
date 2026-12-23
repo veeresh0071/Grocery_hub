@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1",
+    "name": "Fruits & Vegetables",
+    "slug": "fruits-vegetables",
+    "icon": "🥬",
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&h=300&fit=crop",
+    "description": "Fresh organic and locally sourced produce"
+  },
+  {
+    "id": "2",
+    "name": "Dairy & Eggs",
+    "slug": "dairy-eggs",
+    "icon": "🥛",
+    "image": "https://images.unsplash.com/photo-1587110063919-55cc0abce60b?w=400&h=300&fit=crop",
+    "description": "Fresh milk, yogurt, cheese and eggs"
+  },
+  {
+    "id": "3",
+    "name": "Bakery",
+    "slug": "bakery",
+    "icon": "🍞",
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&h=300&fit=crop",
+    "description": "Fresh bread, pastries and baked goods"
+  },
+  {
+    "id": "4",
+    "name": "Staples & Grains",
+    "slug": "staples-grains",
+    "icon": "🌾",
+    "image": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400&h=300&fit=crop",
+    "description": "Rice, flour, dal, spices and more"
+  },
+  {
+    "id": "5",
+    "name": "Snacks",
+    "slug": "snacks",
+    "icon": "🍪",
+    "image": "https://images.unsplash.com/photo-1599599810694-ad8c0f2f8c26?w=400&h=300&fit=crop",
+    "description": "Chips, cookies, candies and snacks"
+  },
+  {
+    "id": "6",
+    "name": "Beverages",
+    "slug": "beverages",
+    "icon": "☕",
+    "image": "https://images.unsplash.com/photo-1597318972268-3a21d9e337e1?w=400&h=300&fit=crop",
+    "description": "Tea, coffee, juices and soft drinks"
+  },
+  {
+    "id": "7",
+    "name": "Personal Care",
+    "slug": "personal-care",
+    "icon": "🧴",
+    "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&h=300&fit=crop",
+    "description": "Soap, shampoo, toothpaste and more"
+  },
+  {
+    "id": "8",
+    "name": "Household & Cleaning",
+    "slug": "household-cleaning",
+    "icon": "🧹",
+    "image": "https://images.unsplash.com/photo-1584622181563-430f63602d4b?w=400&h=300&fit=crop",
+    "description": "Detergent, bleach, and cleaning supplies"
+  },
+  {
+    "id": "9",
+    "name": "Baby Care",
+    "slug": "baby-care",
+    "icon": "👶",
+    "image": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&h=300&fit=crop",
+    "description": "Baby products, diapers, and care items"
+  },
+  {
+    "id": "10",
+    "name": "Kitchen & Home Essentials",
+    "slug": "kitchen-home",
+    "icon": "🏠",
+    "image": "https://images.unsplash.com/photo-1584389929516-67d80f3d5a03?w=400&h=300&fit=crop",
+    "description": "Kitchen tools, containers, and home essentials"
+  }
+]
